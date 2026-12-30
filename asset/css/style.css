@@ -1,0 +1,39 @@
+.body-login {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #024b7c, #5c9ee0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 428px;
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+/* views/layout.php */
+.title-navbar-layout {
+    font-size: 18px;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.btn-logout {
+    text-decoration: none;
+    color: #fff;
+}
+
+.sidebar-menus{
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    padding-bottom: 14px;
+}
